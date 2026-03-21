@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>About Us</title>
+</head>
+
+<body>
+    <div class="head">
+        <header>
+            <div class="logo">
+                <a href="index.html">
+                    <img src="https://www.noy.am/_nuxt/logo.86ebabc8.svg" alt="logoPage">
+                </a>
+            </div>
+            <div class="nav">
+                <nav>
+                    <ul class="med">
+                        <li><a class="color" href="product.html">OUR PRODUCT</a></li>
+                        <li><a class="color" href="">ABOUT US</a></li>
+                        <li><a class="color" href="contact.html">CONTACT US</a></li>
+
+                    </ul>
+                    <i id="burger" class="fa-solid fa-bars"></i>
+                </nav>
+            </div>
+        </header>
+        <div id="menu-place"></div>
+    </div>
+    <div class="opsh">
+        <div class="img">
+        </div>
+        <div class="text">
+            <h1>About Us</h1>
+            <p>“RRR” Mineral Waters Plant CJSC produces natural spring and mineral drinking waters and non-alcoholic
+                carbonated beverages, such as natural mineral water carbonated “Bjni”, natural spring water
+                non-carbonated “NOY”, natural spring water non-carbonated “Aragats”, drinking water for baby food “Noy”,
+                non-alcoholic beverages carbonated : “NOY” and “Aragats” lemonades and “Bjni” with lemon flavor drink .
+                In 2010, the Mineral Waters Plant “RRR” by acquiring the world-famous “Bjni” mineral water plant, it has
+                become one of the leaders in the Armenian waters market, offering an updated and better quality product
+                range. Trying to strengthen its positions in local and international markets, the company has chosen a
+                path of dynamic development and has adopted the principle of satisfying the consumer's & client's
+                requirements.“Bjni” mineral water factory was founded in 1976, on an area of 2.6 hectares, with a
+                production capacity of 8 million bottles/year. Currently, the plant square and the producing capacity
+                have now increased several times. Since its inception, the company “RRR” has been permanently in a
+                process of technical modernization and reconstruction, expanding its production and carrying out
+                technical re-equipment. The company is furnished with the necessary manufacturing units, workshops and
+                facilities in compliance with all the requirements normative documents. “RRR” Mineral Waters Plant
+                company has adhered to superior quality standards , since its inception. Its bestevidence is the
+                numerous quality certificates issued by high-profile international organizations. The company's products
+                conform to the quality standards of not only Armenia but also EAEU other countries, Ukraine, United
+                States, Canada, European countries, UAE and other countries in the Arab world. The company is certified
+                with the requirements ISО 22000 international standard, also attests the high quality of our products.
+            </p>
+        </div>
+    </div>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .menu {
+            position: fixed;
+            z-index: 999;
+            right: 0;
+            top: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 70px;
+            height: 100vh;
+            width: 300px;
+            padding-top: 56px;
+            padding-left: 40px;
+            backdrop-filter: blur(15px);
+            background-color: #0f2b4880;
+        }
+
+        .menu div {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        .menu div a {
+            color: white;
+        }
+
+        .closebut {
+            width: 26px;
+            height: 26px;
+        }
+
+        .head {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            padding: 30px 200px 0 200px;
+        }
+
+        @media screen and (max-width:1550px) {
+            .head {
+                padding: 24px 100px 0 100px;
+
+            }
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: relative;
+            z-index: 999;
+        }
+
+        .med {
+            display: flex;
+            list-style: none;
+            gap: 40px;
+        }
+
+        #burger {
+            display: none;
+        }
+
+        .color {
+            --tw-text-opacity: 1;
+            color: gray;
+            text-decoration: none;
+            font-size: 20px;
+        }
+
+        .color:hover {
+            color: rgb(166, 166, 166);
+        }
+
+        .opsh {
+            height: 100vh;
+            display: flex;
+        }
+
+        .img {
+            height: 100%;
+            width: 40%;
+            background-image: url("https://www.noy.am/_nuxt/Aboute-page-image.10a12a42.png");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: 50% center;
+        }
+
+        .text {
+            padding-left: 5%;
+            padding-right: 5%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 30px;
+            width: 60%;
+        }
+
+        .text h1 {
+            font-size: 32px;
+            font-family: monospace;
+            color: #111d47;
+        }
+
+        .text p {
+            font-size: 16px;
+            font-family: sans-serif;
+            color: rgb(76, 76, 76);
+
+        }
+
+        @media screen and (max-width:1000px) {
+            .opsh {
+                flex-direction: column;
+                height: auto;
+            }
+
+            .img {
+                width: 100%;
+                height: 70vh;
+            }
+
+            .color {
+                color: white;
+            }
+
+            .text {
+                width: 100%;
+                padding-top: 50px;
+                padding-bottom: 50px;
+            }
+
+            .text h1 {
+                display: flex;
+                justify-content: center;
+            }
+
+            .text p {
+                text-align: center;
+            }
+
+            .med {
+                display: none;
+            }
+
+            #burger {
+                display: flex;
+                color: white;
+                font-size: 35px;
+                width: 30px;
+                height: 35px;
+            }
+
+            .head {
+                padding: 24px 60px 0 60px;
+            }
+        }
+
+        @media screen and (max-width:600px) {
+            .head {
+                padding: 25px 30px 0 30px;
+            }
+        }
+    </style>
+    <script>
+        let burger = document.getElementById("burger")
+        let place = document.getElementById("menu-place")
+        let comment = document.createComment("")
+        place.appendChild(comment)
+        let open = false
+        let menu
+        burger.addEventListener("click", function () {
+            if (!open) {
+                menu = document.createElement("div")
+                menu.className = "menu"
+                menu.innerHTML = `
+        <div>
+        <img class="closebut" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAACLSURBVHgBzdJLCoAwDEXR4Eq6/011KU+EFhzYfB/BguAk90iNAJjrGUI+T3P3Zb2Ajb0QbGiwsWOTiZktBuZuVLDwbAZLf2BksHzlngBAWiItREO0IB1RMD5ywMLIJX86LVfXsgwt6+0JlbFIII1lBsMzlatwz4Lwc80GAzFbTETF2MgJ2xAV+cDmDaWLPW7ovWELAAAAAElFTkSuQmCC" alt="">
+            </div>
+            <div>
+            <a href="product.html">OUR PRODUCTS</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="contact.html">CONTACT US</a>
+            </div>
+        `
+                place.replaceChild(menu, comment)
+                menu.querySelector(".closebut").addEventListener("click", () => {
+                    place.replaceChild(comment, menu)
+                    open = false
+                })
+                open = true
+            }
+        })
+
+    </script>
+</body>
+
+</html>

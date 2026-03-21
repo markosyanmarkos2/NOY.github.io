@@ -1,0 +1,235 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.shishabs {
+    position: absolute;
+    height: 650px;
+
+}
+
+.gifradius {
+    border-radius: 50%;
+    object-fit: cover;
+    width: 400px;
+    height: 400px;
+}
+
+.opsh {
+    width: 100vw;
+    display: flex;
+}
+
+.mek {
+    width: 840px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.erku {
+    height: 100vh;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 5%;
+    padding-right: 5%;
+    font-family: sans-serif;
+}
+
+.h1noy {
+    font-size: 40px;
+    color: #111d47;
+    margin-bottom: 25px;
+}
+
+.h1nat {
+    font-size: 24px;
+    color: #111d47;
+    margin-bottom: 25px;
+}
+
+.noyp {
+    color: rgb(81, 81, 81);
+    font-size: 18px;
+    line-height: 140%;
+    margin-bottom: 24px;
+}
+
+.vol {
+    font-size: 24px;
+    margin-bottom: 24px;
+}
+
+.glass {
+    font-size: 20px;
+    color: rgb(81, 81, 81);
+}
+
+a {
+    text-decoration: none;
+}
+
+
+.menu {
+    position: fixed;
+    z-index: 999;
+    right: 0;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+    height: 100vh;
+    width: 300px;
+    padding-top: 56px;
+    padding-left: 40px;
+    backdrop-filter: blur(15px);
+    background-color: #0f2b4880;
+}
+
+.menu div {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.menu div a {
+    color: white;
+}
+
+.closebut {
+    width: 26px;
+    height: 26px;
+}
+
+.head {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    padding: 30px 200px 0 200px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    z-index: 999;
+}
+
+.med {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+#burger {
+    display: none;
+}
+
+.color {
+    --tw-text-opacity: 1;
+    color: gray;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.color:hover {
+    color: rgb(166, 166, 166);
+}
+
+@media screen and (max-width:1537px) {
+    .gifradius {
+        width: 300px;
+        height: 300px;
+    }
+
+    .shishabs {
+        height: 500px;
+
+    }
+
+    .head {
+        padding: 25px 70px 0 70px;
+    }
+
+    .noyp {
+        font-size: 14px;
+    }
+
+    .h1noy {
+        font-size: 32px;
+    }
+
+    .h1nat {
+        font-size: 20px;
+    }
+
+    .vol {
+        font-size: 20px;
+    }
+
+    .glass {
+        font-size: 16px;
+    }
+
+    .mek {
+        width: 700px;
+    }
+}
+
+@media screen and (max-width:1200px) {
+    .opsh {
+        flex-direction: column;
+    }
+
+    .mek {
+        width: 100vw;
+        height: 640px;
+    }
+
+    .erku {
+        width: 100%;
+        height: auto;
+        padding: 76px 80px;
+        text-align: center;
+    }
+
+    .noyp {
+        font-size: 16px;
+    }
+}
+
+@media screen and (max-width:1000px) {
+    .med {
+        display: none;
+    }
+
+    #burger {
+        display: flex;
+        font-size: 30px;
+        color: white;
+    }
+}
+
+@media screen and (max-width:600px) {
+    .head {
+        padding: 25px 30px 0 30px;
+    }
+    .erku{
+        padding: 40px;
+    }
+    .gifradius{
+        width: 250px;
+        height: 250px;
+    }
+    .shishabs{
+        height: 450px;
+    }
+}

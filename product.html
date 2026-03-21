@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Products</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1" />
+    <!-- Link Swiper's CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="product.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Demo styles -->
+    <style>
+        html,
+        body {
+            position: relative;
+            height: 100%;
+        }
+
+        body {
+            font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+            font-size: 14px;
+            color: #fff;
+            margin: 0;
+            padding: 0;
+        }
+
+        .swiper {
+            width: 100%;
+            height: 100%;
+        }
+
+        .swiper-slide {
+            text-align: center;
+            font-size: 18px;
+            z-index: 999;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        .swiper-slide img {
+            display: block;
+
+        }
+
+        .swiper-button-next {
+            padding-right: 20px;
+        }
+
+        .swiper-button-prev {
+            padding-left: 20px;
+        }
+
+        .guyn {
+            height: 60vh;
+            width: 100vw;
+
+        }
+
+        @media screen and (max-width:1200px) {
+            /* .swiper-slide img {
+                height: 300px;
+            } */
+
+            .div {
+                color: black;
+                padding: 10px 20px 10px 20px;
+                border: 2px solid gray;
+                margin-top: 30px;
+            }
+        }
+
+        @media screen and (max-width:600px) {}
+    </style>
+</head>
+
+<body>
+    <div class="head">
+        <header>
+            <div class="logo">
+                <a href="index.html">
+                    <img src="https://www.noy.am/_nuxt/logo.86ebabc8.svg" alt="logoPage">
+                </a>
+            </div>
+            <div class="nav">
+                <nav>
+                    <ul class="med">
+                        <li><a class="color" href="product.html">OUR PRODUCT</a></li>
+                        <li><a class="color" href="about.html">ABOUT US</a></li>
+                        <li><a class="color" href="contact.html">CONTACT US</a></li>
+                    </ul>
+                    <i id="burger" class="fa-solid fa-bars"></i>
+                </nav>
+            </div>
+        </header>
+        <div id="menu-place"></div>
+    </div>
+
+    <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+
+        </div>
+        <div class="swiper-button-next" style="color: white; display: flex;"></div>
+        <div class="swiper-button-prev" style="color: white; display: flex;"></div>
+    </div>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <!-- Initialize Swiper -->
+    <script>
+        
+
+        let burger = document.getElementById("burger")
+        let place = document.getElementById("menu-place")
+
+        let comment = document.createComment("")
+        place.appendChild(comment)
+        let open = false
+        let menu
+        burger.addEventListener("click", function () {
+            if (!open) {
+                menu = document.createElement("div")
+                menu.className = "menu"
+                menu.innerHTML = `
+                <div>
+                    <img class="closebut" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAACLSURBVHgBzdJLCoAwDEXR4Eq6/011KU+EFhzYfB/BguAk90iNAJjrGUI+T3P3Zb2Ajb0QbGiwsWOTiZktBuZuVLDwbAZLf2BksHzlngBAWiItREO0IB1RMD5ywMLIJX86LVfXsgwt6+0JlbFIII1lBsMzlatwz4Lwc80GAzFbTETF2MgJ2xAV+cDmDaWLPW7ovWELAAAAAElFTkSuQmCC" alt="">
+            </div>
+            <div>
+                <a href="product.html">OUR PRODUCTS</a>
+                <a href="about.html">ABOUT US</a>
+                <a href="contact.html">CONTACT US</a>
+            </div>
+            `
+                place.replaceChild(menu, comment)
+                menu.querySelector(".closebut").addEventListener("click", () => {
+                    place.replaceChild(comment, menu)
+                    open = false
+                })
+                open = true
+            }
+        })
+
+        let sw = document.querySelector(".swiper-wrapper");
+        let wid = innerWidth;
+        let obj = {
+            nkarnermas1: [
+                {
+                    id: 1,
+                    img: "https://www.noy.am/bottles/image1.png"
+                },
+                {
+                    id: 2,
+                    img: "https://www.noy.am/bottles/image2.png"
+                },
+                {
+                    id: 3,
+                    img: "https://www.noy.am/bottles/image16.png"
+                },
+                {
+                    id: 4,
+                    img: "https://www.noy.am/bottles/image3.png"
+                },
+            ],
+            nkarnermas2: [
+                {
+                    id: 5,
+                    img: "https://www.noy.am/bottles/image4.png"
+                },
+                {
+                    id: 6,
+                    img: "https://www.noy.am/bottles/image5.png"
+                },
+                {
+                    id: 7,
+                    img: "https://www.noy.am/bottles/image17.png"
+                },
+                {
+                    id: 8,
+                    img: "https://www.noy.am/bottles/image6.png"
+                },
+            ],
+            nkarnermas3: [
+                {
+                    id: 9,
+                    img: "https://www.noy.am/bottles/image7.png"
+                },
+                {
+                    id: 10,
+                    img: "https://www.noy.am/bottles/image8.png"
+                }
+            ],
+            nkarnermas4: [
+                {
+                    id: 11,
+                    img: "https://www.noy.am/bottles/image9.png"
+                },
+                {
+                    id: 12,
+                    img: "https://www.noy.am/bottles/image10.png"
+                },
+                {
+                    id: 13,
+                    img: "https://www.noy.am/bottles/image11.png"
+                },
+                {
+                    id: 14,
+                    img: "https://www.noy.am/bottles/image12.png"
+                }
+            ],
+            nkarnermas5: [
+                {
+                    id: 15,
+                    img: "https://www.noy.am/bottles/image13.png"
+                },
+                {
+                    id: 16,
+                    img: "https://www.noy.am/bottles/image14.png"
+                },
+                {
+                    id: 17,
+                    img: "https://www.noy.am/bottles/image15.png"
+                }
+            ]
+        }
+        if (wid > 1000) {
+            Object.values(obj).forEach((el) => {
+
+                let div = document.createElement("div")
+                div.classList.add("swiper-slide")
+
+                let guyn = document.createElement("div")
+                guyn.classList.add("guyn")
+
+                div.appendChild(guyn)
+                if (el[0].id >= 11) {
+                    guyn.style.background = "linear-gradient(180deg, #52B746 0%, #82CD7B 100%)"
+                } else {
+                    guyn.style.background = "linear-gradient(180deg, #326A9D 0%, #8BADCC 100%)"
+                }
+                el.forEach((el2) => {
+                    let d = document.createElement("div")
+                    d.classList.add("mek")
+                    let img = document.createElement("img")
+                    img.src = el2.img
+                    let a = document.createElement("a")
+                    a.href = "#"
+                    let ddd = document.createElement("div")
+                    ddd.classList.add("div")
+                    ddd.textContent = "Learn More"
+                    ddd.addEventListener("click", () => {
+                        window.location.href = "prod.html?id=" + el2.id
+                    })
+                    a.append(ddd)
+                    d.append(img)
+                    d.append(a)
+                    div.appendChild(d)
+                })
+                sw.appendChild(div)
+
+            });
+        }
+        else if (wid < 1000 && wid >= 630) {
+
+            Object.values(obj).forEach((el) => {
+
+                let div = document.createElement("div")
+                div.classList.add("swiper-slide")
+
+                let guyn = document.createElement("div")
+                guyn.classList.add("guyn")
+
+                if (el[0].id >= 11) {
+                    guyn.style.background = "linear-gradient(180deg, #52B746 0%, #82CD7B 100%)"
+                } else {
+                    guyn.style.background = "linear-gradient(180deg, #326A9D 0%, #8BADCC 100%)"
+                }
+                div.appendChild(guyn)
+                el.forEach((el2, i) => {
+                    if (i == 2) { // նոր slide
+                        sw.appendChild(div)
+
+                        div = document.createElement("div")
+                        div.classList.add("swiper-slide")
+                        let guyn2 = document.createElement("div")
+                        guyn2.classList.add("guyn")
+                        guyn2.style.background = guyn.style.background
+
+                        div.appendChild(guyn2)
+                    }
+
+                    let d = document.createElement("div")
+                    d.classList.add("mek")
+
+                    let img = document.createElement("img")
+                    img.src = el2.img
+
+                    let a = document.createElement("a")
+                    a.href = "#"
+
+                    let ddd = document.createElement("div")
+                    ddd.classList.add("div")
+                    ddd.textContent = "Learn More"
+                    ddd.addEventListener("click", () => {
+                        window.location.href = "prod.html?id=" + el2.id
+                    })
+                    a.append(ddd)
+
+                    d.append(img, a)
+
+                    div.appendChild(d)
+
+
+                })
+
+                sw.appendChild(div)
+
+            })
+        } else if (wid < 630) {
+            Object.values(obj).forEach((el) => {
+                el.forEach((el2) => {
+                    let div = document.createElement("div")
+                    div.classList.add("swiper-slide")
+
+                    let guyn = document.createElement("div")
+                    guyn.classList.add("guyn")
+
+                    if (el[0].id >= 11) {
+                        guyn.style.background = "linear-gradient(180deg, #52B746 0%, #82CD7B 100%)"
+                    } else {
+                        guyn.style.background = "linear-gradient(180deg, #326A9D 0%, #8BADCC 100%)"
+                    }
+                    div.appendChild(guyn)
+                    let d = document.createElement("div")
+                    d.classList.add("mek")
+                    let img = document.createElement("img")
+                    img.src = el2.img
+                    let a = document.createElement("a")
+                    a.href = "#"
+                    let ddd = document.createElement("div")
+                    ddd.classList.add("div")
+                    ddd.textContent = "Learn More"
+                    ddd.addEventListener("click", () => {
+                        window.location.href = "prod.html?id=" + el2.id
+                    })
+                    a.append(ddd)
+                    d.append(img, a)
+                    div.appendChild(d)
+                    sw.appendChild(div)
+                })
+            })
+        }
+
+        var swiper = new Swiper(".mySwiper", {
+            loop:true,
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+        });
+    </script>
+</body>
+
+</html>
+
+

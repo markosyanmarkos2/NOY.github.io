@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Contact</title>
+</head>
+<body>
+    <div class="head">
+        <header>
+            <div class="logo">
+                <a href="index.html">
+                    <img src="https://www.noy.am/_nuxt/logo.86ebabc8.svg" alt="logoPage">
+                </a>
+            </div>
+            <div class="nav">
+                <nav>
+                    <ul class="med">
+                        <li><a class="color" href="product.html">OUR PRODUCT</a></li>
+                        <li><a class="color" href="about.html">ABOUT US</a></li>
+                        <li><a class="color" href="contact.html">CONTACT US</a></li>
+                    </ul>
+                    <i id="burger" class="fa-solid fa-bars"></i>
+                </nav>
+            </div>
+        </header>
+        <div id="menu-place"></div>
+    </div>
+    <div class="opsh">
+        <div class="mek">
+            <div class="info">
+
+                <h1>Contact Us</h1>
+                <div class="txt">
+                    <a href="tel:(012) 808888">
+                        <img src="https://www.noy.am/icons/phone.svg" alt="">
+                        (012) 808888
+                    </a>
+                </div>
+                <div class="txt">
+                    <a href="mailto:">
+                        <img src="https://www.noy.am/icons/mail.svg" alt="">
+                        info@bjni.am
+                    </a>
+                </div>
+                <div class="txt">
+                    <a target="_blank">
+                        <img src="https://www.noy.am/icons/map-pin.svg" alt="">
+                        5; Shovroyan str , Yerevan, Armenia
+                    </a>
+                </div>
+                <div class="txt">
+                    <a href="https://www.facebook.com/NOYwaterArmenia" target="_blank">
+                        <img src="https://www.noy.am/icons/facebook.svg" alt="">
+                        NOY
+                    </a>
+                </div>
+                <div class="txt">
+                    <a href="https://www.instagram.com/noy_armenia/" target="_blank">
+                        <img src="https://www.noy.am/icons/instagram.svg" alt="">
+                        noy_armenia
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="erku">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3047.438519228248!2d44.54444997581606!3d40.19930737147537!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x406aa32b09429cc9%3A0xf8770fe14a6856bc!2s5%20Shovroyan%20St%2C%20Yerevan!5e0!3m2!1sru!2sam!4v1773581338453!5m2!1sru!2sam"
+                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </div>
+    <script>
+        let burger = document.getElementById("burger")
+        let place = document.getElementById("menu-place")
+        let comment = document.createComment("")
+        place.appendChild(comment)
+        let open = false
+        let menu
+        burger.addEventListener("click", function () {
+            if (!open) {
+                menu = document.createElement("div")
+                menu.className = "menu"
+                menu.innerHTML = `
+        <div>
+        <img class="closebut" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAACLSURBVHgBzdJLCoAwDEXR4Eq6/011KU+EFhzYfB/BguAk90iNAJjrGUI+T3P3Zb2Ajb0QbGiwsWOTiZktBuZuVLDwbAZLf2BksHzlngBAWiItREO0IB1RMD5ywMLIJX86LVfXsgwt6+0JlbFIII1lBsMzlatwz4Lwc80GAzFbTETF2MgJ2xAV+cDmDaWLPW7ovWELAAAAAElFTkSuQmCC" alt="">
+            </div>
+            <div>
+            <a href="product.html">OUR PRODUCTS</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="contact.html">CONTACT US</a>
+            </div>
+        `
+                place.replaceChild(menu, comment)
+                menu.querySelector(".closebut").addEventListener("click", () => {
+                    place.replaceChild(comment, menu)
+                    open = false
+                })
+                open = true
+            }
+        })
+    </script>
+</body>
+</html>

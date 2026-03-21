@@ -1,0 +1,148 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.kes {
+    position: absolute;
+    height: 70vh;
+    background: linear-gradient(180deg, #326A9D 0%, #8BADCC 100%);
+    width: 100vw;
+}
+
+.head {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    padding: 30px 200px 0 200px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    z-index: 999;
+}
+
+.med {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+#burger {
+    display: none;
+}
+
+.color {
+    --tw-text-opacity: 1;
+    color: rgb(255 255 255 / var(--tw-text-opacity));
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.color:hover {
+    color: rgb(166, 166, 166);
+}
+
+.div {
+    color: black;
+    padding: 20px 40px 20px 40px;
+    border: 2px solid gray;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    transition: 0.3s;
+}
+
+.div:hover {
+    background-color: #111d47;
+    color: white;
+}
+
+.guyn {
+    position: absolute;
+    top: 0;
+    z-index: 1;
+}
+
+.swipper-slide {
+    position: relative;
+    z-index: 999;
+}
+
+.mek {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#mediaMin600 {
+    display: none;
+}
+
+.menu {
+    position: absolute;
+    z-index: 999;
+    right: 0;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+    height: 100vh;
+    width: 300px;
+    padding-top: 56px;
+    padding-left: 40px;
+    backdrop-filter: blur(15px);
+    background-color: #0f2b4880;
+}
+
+a {
+    text-decoration: none;
+}
+
+.menu div {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.menu div a {
+    color: white;
+    text-decoration: none;
+}
+
+.closebut {
+    width: 26px;
+    height: 26px;
+}
+
+@media screen and (max-width:1550px) {
+    .head {
+        padding: 25px 70px 0 70px;
+    }
+}
+
+@media screen and (max-width:1000px) {
+    .med {
+        display: none;
+    }
+
+    #burger {
+        display: flex;
+        color: white;
+        font-size: 35px;
+        width: 30px;
+        height: 35px;
+    }
+}
+
+@media screen and (max-width:600px) {
+    .head {
+        padding: 25px 30px 0 30px;
+    }
+}

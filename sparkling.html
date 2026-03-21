@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Noy</title>
+</head>
+
+<body>
+    <div class="head">
+        <header>
+            <div class="logo">
+                <a href="index.html">
+                    <img src="https://www.noy.am/_nuxt/logo.86ebabc8.svg" alt="logoPage">
+                </a>
+            </div>
+            <div class="nav">
+                <nav>
+                    <ul class="med">
+                        <li><a class="color" href="product.html">OUR PRODUCT</a></li>
+                        <li><a class="color" href="about.html">ABOUT US</a></li>
+                        <li><a class="color" href="contact.html">CONTACT US</a></li>
+
+                    </ul>
+                    <i id="burger" class="fa-solid fa-bars"></i>
+                </nav>
+            </div>
+        </header>
+        <div id="menu-place"></div>
+    </div>
+    <div class="opsh">
+        <div class="mek">
+            <video class="gifradius" width="400px" height="400px" autoplay muted loop playsinline>
+                <source src="https://www.noy.am/_nuxt/video.f9ac9001.mp4" type="video/mp4">
+            </video>
+            <img class="shishabs" src="https://www.noy.am/_nuxt/bjni-green-bottle.796d6076.png" alt="">
+        </div>
+        <div class="erku">
+            <p class="h1noy">
+                BJNI
+            </p>
+            <p class="h1nat">
+                NATURAL MINERAL WATER
+            </p>
+            <p class="noyp">
+                "Noy" natural spring water is life-giving water of crystal pureness coming from high Armenian mountains,
+                it's bottled from an independent underground spring that is located in the village Alapars, 35 km from
+                "Bjni" natural mineral water is bottled from the 2-ЭK well of the "Bjni" carbonic acid’s mineral water
+                field, which is a duble of the 1/67 well discovered in the same area in 1968.The source of the
+                miraculous mineral water “Bjni” is located in the middle stream of the Hrazdan River, in a picturesque
+                gorge at an altitude of 1700 m above sea level, in the area of Bjni village. During the production,
+                mineral water goes through such treatment that does not change its basic composition and properties.Gas
+                saturation of mineral water is carried out with carbon dioxide gas separated from the well (spring) ,
+                which first goes through several stages of treatment. Depending on legal requirements for the operation
+                and marketing of natural mineral waters in different countries adopted different definitions and the
+                full trade names of "Bjni" natural mineral water may differ when sold. In the territory of the EAEU, it
+                is sold under the trade name of: natural mineral drinking medicinal-table water ‘’BJNI’’ with gaz from
+                the spring. In the territory of the European Union, it is sold under the trade name of: ‘’BJNI’’ natural
+                mineral water fortified with gas from the spring, in the USA: natural mineral water carbonated ‘’BJNI’’,
+                etc. Bjni mineral water is little mineralized (M 4.4-5.6 g/l) and mixed type(which contains sodium,
+                potassium, calcium, magnesium ions, as well as hydrocarbonates, chlorides, sulfates.), It belongs to the
+                group of hydrocarbonate sodium mineral waters, it also contains biologically active components: silicon
+                (recalculated as H2SiO3) and boron (recalculated as H3BO3). Many years of clinical-experimental research
+                carried out by the Scientific Research Institute of Spa Medicine and Physical Medicine have allowed to
+                ascribe urative-preventive properties to Bjni mineral water which are describes in the balneological
+                conclusion.</p>
+            <p class="vol">
+                The volume of the bottle
+            </p>
+            <p class="glass">
+                0,5 L Glass Bottle
+            </p>
+        </div>
+    </div>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        .shishabs {
+            position: absolute;
+            height: 500px;
+        }
+
+        .gifradius {
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .opsh {
+            width: 100vw;
+            display: flex;
+        }
+
+        .mek {
+            width: 840px;
+            height: 100vh;
+            background: linear-gradient(189.78deg, #99d9a6 7.35%, #4eb11f 92.65%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .erku {
+            height: 100vh;
+            width: 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding-left: 50px;
+            padding-right: 10px;
+            font-family: sans-serif;
+        }
+
+        .h1noy {
+            font-size: 40px;
+            color: #111d47;
+            margin-bottom: 25px;
+        }
+
+        .h1nat {
+            font-size: 24px;
+            color: #111d47;
+            margin-bottom: 25px;
+        }
+
+        .noyp {
+            color: rgb(81, 81, 81);
+            font-size: 18px;
+            line-height: 140%;
+            margin-bottom: 24px;
+        }
+
+        .vol {
+            font-size: 24px;
+            margin-bottom: 24px;
+        }
+
+        .glass {
+            font-size: 20px;
+            color: rgb(81, 81, 81);
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+
+        .menu {
+            position: fixed;
+            z-index: 999;
+            right: 0;
+            top: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 70px;
+            height: 100vh;
+            width: 300px;
+            padding-top: 56px;
+            padding-left: 40px;
+            backdrop-filter: blur(15px);
+            background-color: #0f2b4880;
+        }
+
+        .menu div {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        .menu div a {
+            color: white;
+        }
+
+        .closebut {
+            width: 26px;
+            height: 26px;
+        }
+
+        .head {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            padding: 30px 200px 0 200px;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: relative;
+            z-index: 999;
+        }
+
+        .med {
+            display: flex;
+            list-style: none;
+            gap: 40px;
+        }
+
+        #burger {
+            display: none;
+        }
+
+        .color {
+            --tw-text-opacity: 1;
+            color: gray;
+            text-decoration: none;
+            font-size: 20px;
+        }
+
+        .color:hover {
+            color: rgb(166, 166, 166);
+        }
+
+        @media screen and (max-width:1537px) {
+            .gifradius {
+                width: 300px;
+                height: 300px;
+            }
+
+            .shishabs {
+                height: 400px;
+            }
+
+            .head {
+                padding: 25px 70px 0 70px;
+            }
+
+            .noyp {
+                font-size: 14px;
+            }
+
+            .h1noy {
+                font-size: 32px;
+            }
+
+            .h1nat {
+                font-size: 20px;
+            }
+
+            .vol {
+                font-size: 20px;
+            }
+
+            .glass {
+                font-size: 16px;
+            }
+
+            .mek {
+                width: 700px;
+            }
+        }
+
+        @media screen and (max-width:1200px) {
+            .opsh {
+                flex-direction: column;
+            }
+
+            .mek {
+                width: 100vw;
+                height: 640px;
+            }
+
+            .erku {
+                width: 100%;
+                height: auto;
+                padding: 76px 80px;
+                text-align: center;
+            }
+
+            .noyp {
+                font-size: 16px;
+            }
+        }
+
+        @media screen and (max-width:1000px) {
+            .med {
+                display: none;
+            }
+
+            #burger {
+                display: flex;
+                font-size: 30px;
+                color: white;
+            }
+        }
+
+        @media screen and (max-width:600px) {
+            .head {
+                padding: 25px 30px 0 30px;
+            }
+        }
+    </style>
+    <script>
+        let burger = document.getElementById("burger")
+        let place = document.getElementById("menu-place")
+
+
+        let comment = document.createComment("")
+        place.appendChild(comment)
+        let open = false
+        let menu
+        burger.addEventListener("click", function () {
+            if (!open) {
+                menu = document.createElement("div")
+                menu.className = "menu"
+                menu.innerHTML = `
+        <div>
+        <img class="closebut" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAACLSURBVHgBzdJLCoAwDEXR4Eq6/011KU+EFhzYfB/BguAk90iNAJjrGUI+T3P3Zb2Ajb0QbGiwsWOTiZktBuZuVLDwbAZLf2BksHzlngBAWiItREO0IB1RMD5ywMLIJX86LVfXsgwt6+0JlbFIII1lBsMzlatwz4Lwc80GAzFbTETF2MgJ2xAV+cDmDaWLPW7ovWELAAAAAElFTkSuQmCC" alt="">
+            </div>
+            <div>
+            <a href="product.html">OUR PRODUCTS</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="contact.html">CONTACT US</a>
+            </div>
+        `
+                place.replaceChild(menu, comment)
+                menu.querySelector(".closebut").addEventListener("click", () => {
+                    place.replaceChild(comment, menu)
+                    open = false
+                })
+                open = true
+            }
+        })
+
+    </script>
+</body>
+
+</html>
